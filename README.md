@@ -7,8 +7,6 @@
 
 - Currently, I'm studying: **Cloud Computing**
 
-- I'm developing an artificial intelligence for the **Viper 2.0** project, by **IVIC LTDA**.
-
 - I'm developing a study website containing documentation for all things computer-related: [IT Support](https://suporte-informatica.vercel.app/)
 
 - On most days, you'll find me playing chess and its variants: [https://lichess.org/@/David_Carlos](https://lichess.org/@/David_Carlos)
